@@ -18,3 +18,6 @@ End-to-end data science project (FIT1043) covering data wrangling, exploratory d
 * **Machine Learning:** Scikit-learn
 * **Visualization:** Matplotlib, Seaborn
 * **Environment:** Jupyter Notebook
+
+## Dataset
+* Dataset is above.
